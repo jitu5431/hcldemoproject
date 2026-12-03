@@ -1,0 +1,5932 @@
+{
+  "test": {
+    "split": "test",
+    "n": 150,
+    "role": "security_analyst",
+    "now": "2026-11-30T12:00:00",
+    "recommender_mode": {
+      "extractive": 150
+    },
+    "llm_used": 0,
+    "step_match_threshold": 70.0,
+    "overall": {
+      "n": 150,
+      "n_recommended": 138,
+      "recommended_rate": 0.92,
+      "source_accuracy": 0.8986,
+      "source_accuracy_gold_cluster_only": 0.9612,
+      "n_recommended_without_gold_cluster": 9,
+      "step_recall": 0.9248,
+      "step_precision": 0.9203,
+      "step_f1": 0.9149,
+      "n_steps": 635,
+      "steps_with_citation": 1.0,
+      "steps_citation_valid": 1.0
+    },
+    "by_hard_case": {
+      "conflicting": {
+        "n": 13,
+        "n_recommended": 13,
+        "recommended_rate": 1.0,
+        "source_accuracy": 0.8462,
+        "source_accuracy_gold_cluster_only": 0.8462,
+        "n_recommended_without_gold_cluster": 0,
+        "step_recall": 0.8654,
+        "step_precision": 0.8402,
+        "step_f1": 0.8442,
+        "n_steps": 70,
+        "steps_with_citation": 1.0,
+        "steps_citation_valid": 1.0
+      },
+      "decoy": {
+        "n": 16,
+        "n_recommended": 16,
+        "recommended_rate": 1.0,
+        "source_accuracy": 1.0,
+        "source_accuracy_gold_cluster_only": 1.0,
+        "n_recommended_without_gold_cluster": 0,
+        "step_recall": 0.9688,
+        "step_precision": 0.9549,
+        "step_f1": 0.9569,
+        "n_steps": 78,
+        "steps_with_citation": 1.0,
+        "steps_citation_valid": 1.0
+      },
+      "near_priority": {
+        "n": 13,
+        "n_recommended": 13,
+        "recommended_rate": 1.0,
+        "source_accuracy": 0.9231,
+        "source_accuracy_gold_cluster_only": 0.9231,
+        "n_recommended_without_gold_cluster": 0,
+        "step_recall": 0.8846,
+        "step_precision": 0.8991,
+        "step_f1": 0.8834,
+        "n_steps": 58,
+        "steps_with_citation": 1.0,
+        "steps_citation_valid": 1.0
+      },
+      "none": {
+        "n": 80,
+        "n_recommended": 80,
+        "recommended_rate": 1.0,
+        "source_accuracy": 0.975,
+        "source_accuracy_gold_cluster_only": 0.975,
+        "n_recommended_without_gold_cluster": 0,
+        "step_recall": 0.9287,
+        "step_precision": 0.9292,
+        "step_f1": 0.9216,
+        "n_steps": 352,
+        "steps_with_citation": 1.0,
+        "steps_citation_valid": 1.0
+      },
+      "out_of_scope": {
+        "n": 14,
+        "n_recommended": 5,
+        "recommended_rate": 0.3571,
+        "source_accuracy": 0.0,
+        "source_accuracy_gold_cluster_only": null,
+        "n_recommended_without_gold_cluster": 5,
+        "step_recall": null,
+        "step_precision": null,
+        "step_f1": null,
+        "n_steps": 24,
+        "steps_with_citation": 1.0,
+        "steps_citation_valid": 1.0
+      },
+      "vague": {
+        "n": 14,
+        "n_recommended": 11,
+        "recommended_rate": 0.7857,
+        "source_accuracy": 0.6364,
+        "source_accuracy_gold_cluster_only": 1.0,
+        "n_recommended_without_gold_cluster": 4,
+        "step_recall": 0.9643,
+        "step_precision": 0.9286,
+        "step_f1": 0.932,
+        "n_steps": 53,
+        "steps_with_citation": 1.0,
+        "steps_citation_valid": 1.0
+      }
+    },
+    "all_steps_citation_valid": 1.0,
+    "per_ticket": [
+      {
+        "ticket_id": "INC105434",
+        "cluster_id": "C062",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8706,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105448",
+        "cluster_id": "C074",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.8876,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105457",
+        "cluster_id": "C143",
+        "hard_case": "near_priority",
+        "decision": "VERIFY",
+        "score": 0.7466,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8888888888888888,
+          "f1": 0.9411764705882353
+        },
+        "n_steps": 9,
+        "n_cited": 9,
+        "n_valid": 9
+      },
+      {
+        "ticket_id": "INC105462",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "VERIFY",
+        "score": 0.663,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105471",
+        "cluster_id": "C109",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8266,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105486",
+        "cluster_id": "C113",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.5938,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105491",
+        "cluster_id": "C009",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.77,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105497",
+        "cluster_id": "C043",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.8982,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105499",
+        "cluster_id": "C128",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.92,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105507",
+        "cluster_id": "C093",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9041,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105508",
+        "cluster_id": "C074",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.923,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105529",
+        "cluster_id": "C039",
+        "hard_case": "vague",
+        "decision": "RECOMMEND",
+        "score": 0.8613,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105535",
+        "cluster_id": "C033",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9435,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105542",
+        "cluster_id": "C034",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9416,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105545",
+        "cluster_id": "C011",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9231,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105558",
+        "cluster_id": "C084",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9355,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105566",
+        "cluster_id": "C144",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.7104,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105572",
+        "cluster_id": "C002",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8858,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105575",
+        "cluster_id": "C072",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.91,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105577",
+        "cluster_id": "C052",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.8454,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC105595",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "ESCALATE",
+        "score": 0.1502,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC105600",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2899,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC105615",
+        "cluster_id": "C108",
+        "hard_case": "decoy",
+        "decision": "VERIFY",
+        "score": 0.7996,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.875,
+          "f1": 0.9333333333333333
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC105620",
+        "cluster_id": "C057",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9267,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105642",
+        "cluster_id": "C050",
+        "hard_case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8209,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.875,
+          "f1": 0.9333333333333333
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC105646",
+        "cluster_id": "C140",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8532,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105661",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.6547,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105662",
+        "cluster_id": "C143",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8386,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105676",
+        "cluster_id": "C037",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.8896,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105683",
+        "cluster_id": "C082",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9335,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.75,
+          "f1": 0.75
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105686",
+        "cluster_id": "C007",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9313,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105720",
+        "cluster_id": "C080",
+        "hard_case": "vague",
+        "decision": "RECOMMEND",
+        "score": 0.8416,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105736",
+        "cluster_id": "C092",
+        "hard_case": "decoy",
+        "decision": "VERIFY",
+        "score": 0.7851,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8888888888888888,
+          "f1": 0.9411764705882353
+        },
+        "n_steps": 9,
+        "n_cited": 9,
+        "n_valid": 9
+      },
+      {
+        "ticket_id": "INC105743",
+        "cluster_id": "C089",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.8272,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 7,
+        "n_cited": 7,
+        "n_valid": 7
+      },
+      {
+        "ticket_id": "INC105776",
+        "cluster_id": "C132",
+        "hard_case": "vague",
+        "decision": "VERIFY",
+        "score": 0.7664,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC105787",
+        "cluster_id": "C055",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9082,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105796",
+        "cluster_id": "C123",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.6927,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC105803",
+        "cluster_id": "C010",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8654,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105821",
+        "cluster_id": "C136",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.913,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105831",
+        "cluster_id": "C115",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9267,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105845",
+        "cluster_id": "C113",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8316,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105849",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.8216,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105858",
+        "cluster_id": "C008",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8975,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105875",
+        "cluster_id": "C083",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9518,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105888",
+        "cluster_id": "C042",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.931,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105902",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2652,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC105937",
+        "cluster_id": "C097",
+        "hard_case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8269,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8571428571428571,
+          "f1": 0.923076923076923
+        },
+        "n_steps": 7,
+        "n_cited": 7,
+        "n_valid": 7
+      },
+      {
+        "ticket_id": "INC105955",
+        "cluster_id": "C075",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9593,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.75,
+          "f1": 0.75
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105958",
+        "cluster_id": "C091",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.7255,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105993",
+        "cluster_id": "C030",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8055,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106037",
+        "cluster_id": "C039",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.8968,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106042",
+        "cluster_id": "C098",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9184,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106056",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.3604,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC106068",
+        "cluster_id": "C118",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9417,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106077",
+        "cluster_id": "C080",
+        "hard_case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8218,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.75,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC106126",
+        "cluster_id": "C004",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9559,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC106138",
+        "cluster_id": "C136",
+        "hard_case": "near_priority",
+        "decision": "VERIFY",
+        "score": 0.709,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": 0.5,
+          "precision": 0.25,
+          "f1": 0.3333333333333333
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC106163",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2717,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC106168",
+        "cluster_id": "C026",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9299,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106170",
+        "cluster_id": "C007",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9422,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC106192",
+        "cluster_id": "C135",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.8686,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8888888888888888,
+          "f1": 0.9411764705882353
+        },
+        "n_steps": 9,
+        "n_cited": 9,
+        "n_valid": 9
+      },
+      {
+        "ticket_id": "INC106201",
+        "cluster_id": "C041",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8935,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106261",
+        "cluster_id": "C146",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9546,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106283",
+        "cluster_id": "C052",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.8247,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC106305",
+        "cluster_id": "C148",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.801,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106329",
+        "cluster_id": "C080",
+        "hard_case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8785,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.75,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC106348",
+        "cluster_id": "C096",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8376,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106371",
+        "cluster_id": "C028",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.8036,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC106394",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "VERIFY",
+        "score": 0.8166,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106409",
+        "cluster_id": "C120",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9372,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106417",
+        "cluster_id": "C047",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9602,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106425",
+        "cluster_id": "C046",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8731,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106439",
+        "cluster_id": "C019",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9289,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106452",
+        "cluster_id": "C036",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9417,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106469",
+        "cluster_id": "C020",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.8114,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC106473",
+        "cluster_id": "C104",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9201,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106492",
+        "cluster_id": "C033",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8693,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106499",
+        "cluster_id": "C141",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.922,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106508",
+        "cluster_id": "C102",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.942,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106524",
+        "cluster_id": "C149",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8196,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106571",
+        "cluster_id": "C070",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8749,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106587",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "ESCALATE",
+        "score": 0.4339,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC106596",
+        "cluster_id": "C145",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.8398,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.625,
+          "f1": 0.7692307692307693
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC106605",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.7864,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 7,
+        "n_cited": 7,
+        "n_valid": 7
+      },
+      {
+        "ticket_id": "INC106633",
+        "cluster_id": "C105",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.832,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106638",
+        "cluster_id": "C019",
+        "hard_case": "vague",
+        "decision": "RECOMMEND",
+        "score": 0.9129,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106682",
+        "cluster_id": "C115",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9146,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.75,
+          "f1": 0.75
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106696",
+        "cluster_id": "C051",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9474,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106697",
+        "cluster_id": "C067",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8265,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106733",
+        "cluster_id": "C078",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8879,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106742",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "VERIFY",
+        "score": 0.6355,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 9,
+        "n_cited": 9,
+        "n_valid": 9
+      },
+      {
+        "ticket_id": "INC106743",
+        "cluster_id": "C051",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9391,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106746",
+        "cluster_id": "C114",
+        "hard_case": "vague",
+        "decision": "RECOMMEND",
+        "score": 0.8367,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106771",
+        "cluster_id": "C097",
+        "hard_case": "decoy",
+        "decision": "VERIFY",
+        "score": 0.8021,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.7142857142857143,
+          "f1": 0.8333333333333333
+        },
+        "n_steps": 7,
+        "n_cited": 7,
+        "n_valid": 7
+      },
+      {
+        "ticket_id": "INC106778",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2789,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC106804",
+        "cluster_id": "C101",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9171,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.75,
+          "f1": 0.75
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106853",
+        "cluster_id": "C048",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9368,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC106945",
+        "cluster_id": "C133",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9254,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC106963",
+        "cluster_id": "C104",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9271,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107008",
+        "cluster_id": "C084",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9447,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC107011",
+        "cluster_id": "C117",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.7921,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107067",
+        "cluster_id": "C047",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9489,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC107106",
+        "cluster_id": "C045",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8978,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC107115",
+        "cluster_id": "C007",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9541,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8333333333333334,
+          "f1": 0.9090909090909091
+        },
+        "n_steps": 6,
+        "n_cited": 6,
+        "n_valid": 6
+      },
+      {
+        "ticket_id": "INC107129",
+        "cluster_id": "C031",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8855,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC107130",
+        "cluster_id": "C097",
+        "hard_case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8072,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8571428571428571,
+          "f1": 0.923076923076923
+        },
+        "n_steps": 7,
+        "n_cited": 7,
+        "n_valid": 7
+      },
+      {
+        "ticket_id": "INC107158",
+        "cluster_id": "C138",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.929,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107201",
+        "cluster_id": "C099",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9087,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107215",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "ESCALATE",
+        "score": 0.3238,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC107223",
+        "cluster_id": "C125",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.763,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC107239",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.7888,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107255",
+        "cluster_id": "C134",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.7853,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 9,
+        "n_cited": 9,
+        "n_valid": 9
+      },
+      {
+        "ticket_id": "INC107272",
+        "cluster_id": "C085",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.7965,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.5714285714285714,
+          "f1": 0.6486486486486486
+        },
+        "n_steps": 7,
+        "n_cited": 7,
+        "n_valid": 7
+      },
+      {
+        "ticket_id": "INC107276",
+        "cluster_id": "C081",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.977,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC107282",
+        "cluster_id": "C072",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.7913,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107290",
+        "cluster_id": "C050",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.8027,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107298",
+        "cluster_id": "C086",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8955,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC107312",
+        "cluster_id": "C012",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8256,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC107337",
+        "cluster_id": "C103",
+        "hard_case": "vague",
+        "decision": "RECOMMEND",
+        "score": 0.8228,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107344",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.3461,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC107358",
+        "cluster_id": "C043",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8808,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC107377",
+        "cluster_id": "C044",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8871,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107395",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2292,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC107409",
+        "cluster_id": "C074",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9317,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107422",
+        "cluster_id": "C024",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9345,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC107438",
+        "cluster_id": "C037",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.8362,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107443",
+        "cluster_id": "C032",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.895,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107473",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "VERIFY",
+        "score": 0.7794,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107481",
+        "cluster_id": "C096",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9149,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.75,
+          "f1": 0.75
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107508",
+        "cluster_id": "C058",
+        "hard_case": "vague",
+        "decision": "RECOMMEND",
+        "score": 0.8901,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107511",
+        "cluster_id": "C108",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8453,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ201963",
+        "cluster_id": "C150",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8188,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ201978",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.6982,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 6,
+        "n_cited": 6,
+        "n_valid": 6
+      },
+      {
+        "ticket_id": "REQ201986",
+        "cluster_id": "C016",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.951,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "REQ201994",
+        "cluster_id": "C119",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9183,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202017",
+        "cluster_id": "C013",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8993,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.8,
+          "precision": 1.0,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202023",
+        "cluster_id": "C124",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8949,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202054",
+        "cluster_id": "C003",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9532,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "REQ202060",
+        "cluster_id": "C001",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8282,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "REQ202089",
+        "cluster_id": "C077",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9541,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "REQ202115",
+        "cluster_id": "C126",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.7991,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202147",
+        "cluster_id": "C127",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9095,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.75,
+          "f1": 0.75
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202162",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2736,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "REQ202178",
+        "cluster_id": "C005",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.922,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "REQ202189",
+        "cluster_id": "C095",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.891,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202195",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2347,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "REQ202200",
+        "cluster_id": "C112",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9311,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202228",
+        "cluster_id": "C129",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.7419,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202265",
+        "cluster_id": "C087",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9337,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202269",
+        "cluster_id": "C069",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9116,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      }
+    ],
+    "generated_at": "2026-12-03T21:31:54"
+  },
+  "val": {
+    "split": "val",
+    "n": 150,
+    "role": "security_analyst",
+    "now": "2026-11-30T12:00:00",
+    "recommender_mode": {
+      "extractive": 150
+    },
+    "llm_used": 0,
+    "step_match_threshold": 70.0,
+    "overall": {
+      "n": 150,
+      "n_recommended": 135,
+      "recommended_rate": 0.9,
+      "source_accuracy": 0.9259,
+      "source_accuracy_gold_cluster_only": 0.969,
+      "n_recommended_without_gold_cluster": 6,
+      "step_recall": 0.9465,
+      "step_precision": 0.9221,
+      "step_f1": 0.9253,
+      "n_steps": 621,
+      "steps_with_citation": 1.0,
+      "steps_citation_valid": 1.0
+    },
+    "by_hard_case": {
+      "conflicting": {
+        "n": 13,
+        "n_recommended": 13,
+        "recommended_rate": 1.0,
+        "source_accuracy": 0.9231,
+        "source_accuracy_gold_cluster_only": 0.9231,
+        "n_recommended_without_gold_cluster": 0,
+        "step_recall": 0.9808,
+        "step_precision": 0.7917,
+        "step_f1": 0.8707,
+        "n_steps": 84,
+        "steps_with_citation": 1.0,
+        "steps_citation_valid": 1.0
+      },
+      "decoy": {
+        "n": 16,
+        "n_recommended": 16,
+        "recommended_rate": 1.0,
+        "source_accuracy": 1.0,
+        "source_accuracy_gold_cluster_only": 1.0,
+        "n_recommended_without_gold_cluster": 0,
+        "step_recall": 0.9531,
+        "step_precision": 0.9786,
+        "step_f1": 0.9615,
+        "n_steps": 69,
+        "steps_with_citation": 1.0,
+        "steps_citation_valid": 1.0
+      },
+      "near_priority": {
+        "n": 13,
+        "n_recommended": 13,
+        "recommended_rate": 1.0,
+        "source_accuracy": 0.9231,
+        "source_accuracy_gold_cluster_only": 0.9231,
+        "n_recommended_without_gold_cluster": 0,
+        "step_recall": 0.9231,
+        "step_precision": 0.9519,
+        "step_f1": 0.9286,
+        "n_steps": 54,
+        "steps_with_citation": 1.0,
+        "steps_citation_valid": 1.0
+      },
+      "none": {
+        "n": 80,
+        "n_recommended": 80,
+        "recommended_rate": 1.0,
+        "source_accuracy": 0.975,
+        "source_accuracy_gold_cluster_only": 0.975,
+        "n_recommended_without_gold_cluster": 0,
+        "step_recall": 0.945,
+        "step_precision": 0.9221,
+        "step_f1": 0.9244,
+        "n_steps": 361,
+        "steps_with_citation": 1.0,
+        "steps_citation_valid": 1.0
+      },
+      "out_of_scope": {
+        "n": 14,
+        "n_recommended": 4,
+        "recommended_rate": 0.2857,
+        "source_accuracy": 0.0,
+        "source_accuracy_gold_cluster_only": null,
+        "n_recommended_without_gold_cluster": 4,
+        "step_recall": null,
+        "step_precision": null,
+        "step_f1": null,
+        "n_steps": 15,
+        "steps_with_citation": 1.0,
+        "steps_citation_valid": 1.0
+      },
+      "vague": {
+        "n": 14,
+        "n_recommended": 9,
+        "recommended_rate": 0.6429,
+        "source_accuracy": 0.7778,
+        "source_accuracy_gold_cluster_only": 1.0,
+        "n_recommended_without_gold_cluster": 2,
+        "step_recall": 0.9286,
+        "step_precision": 0.9796,
+        "step_f1": 0.9482,
+        "n_steps": 38,
+        "steps_with_citation": 1.0,
+        "steps_citation_valid": 1.0
+      }
+    },
+    "all_steps_citation_valid": 1.0,
+    "per_ticket": [
+      {
+        "ticket_id": "INC105401",
+        "cluster_id": "C071",
+        "hard_case": "near_priority",
+        "decision": "VERIFY",
+        "score": 0.7935,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.375,
+          "f1": 0.5
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC105406",
+        "cluster_id": "C109",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9093,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105440",
+        "cluster_id": "C106",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8937,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105469",
+        "cluster_id": "C111",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8944,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105503",
+        "cluster_id": "C065",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9415,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105517",
+        "cluster_id": "C023",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9636,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105528",
+        "cluster_id": "C036",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9703,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105551",
+        "cluster_id": "C139",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.7722,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.8,
+          "precision": 1.0,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC105552",
+        "cluster_id": "C032",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.7722,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.4444444444444444,
+          "f1": 0.6153846153846153
+        },
+        "n_steps": 9,
+        "n_cited": 9,
+        "n_valid": 9
+      },
+      {
+        "ticket_id": "INC105590",
+        "cluster_id": "C058",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.7481,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC105598",
+        "cluster_id": "C044",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9107,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105601",
+        "cluster_id": "C050",
+        "hard_case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8127,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.875,
+          "f1": 0.9333333333333333
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC105608",
+        "cluster_id": "C039",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9271,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105627",
+        "cluster_id": "C020",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.921,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105635",
+        "cluster_id": "C090",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.8622,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 7,
+        "n_cited": 7,
+        "n_valid": 7
+      },
+      {
+        "ticket_id": "INC105654",
+        "cluster_id": "C072",
+        "hard_case": "vague",
+        "decision": "RECOMMEND",
+        "score": 0.8042,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105670",
+        "cluster_id": "C132",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9459,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105680",
+        "cluster_id": "C022",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.7852,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105698",
+        "cluster_id": "C051",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9261,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105707",
+        "cluster_id": "C009",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9588,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105716",
+        "cluster_id": "C145",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8584,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105729",
+        "cluster_id": "C038",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8324,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105734",
+        "cluster_id": "C115",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.8085,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.42857142857142855,
+          "f1": 0.5454545454545454
+        },
+        "n_steps": 7,
+        "n_cited": 7,
+        "n_valid": 7
+      },
+      {
+        "ticket_id": "INC105748",
+        "cluster_id": "C108",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9044,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105756",
+        "cluster_id": "C122",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8855,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105770",
+        "cluster_id": "C063",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8805,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105775",
+        "cluster_id": "C002",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9126,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105812",
+        "cluster_id": "C084",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9261,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105818",
+        "cluster_id": "C007",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9513,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8333333333333334,
+          "f1": 0.9090909090909091
+        },
+        "n_steps": 6,
+        "n_cited": 6,
+        "n_valid": 6
+      },
+      {
+        "ticket_id": "INC105838",
+        "cluster_id": "C148",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8742,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105840",
+        "cluster_id": "C011",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8782,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC105856",
+        "cluster_id": "C097",
+        "hard_case": "decoy",
+        "decision": "VERIFY",
+        "score": 0.8091,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8571428571428571,
+          "f1": 0.923076923076923
+        },
+        "n_steps": 7,
+        "n_cited": 7,
+        "n_valid": 7
+      },
+      {
+        "ticket_id": "INC105860",
+        "cluster_id": "C097",
+        "hard_case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8612,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.75,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC105880",
+        "cluster_id": "C050",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.7928,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.5,
+          "f1": 0.6
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105896",
+        "cluster_id": "C037",
+        "hard_case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8372,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.625,
+          "f1": 0.7692307692307693
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC105898",
+        "cluster_id": "C097",
+        "hard_case": "vague",
+        "decision": "VERIFY",
+        "score": 0.8299,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8571428571428571,
+          "f1": 0.923076923076923
+        },
+        "n_steps": 7,
+        "n_cited": 7,
+        "n_valid": 7
+      },
+      {
+        "ticket_id": "INC105911",
+        "cluster_id": "C116",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9046,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105913",
+        "cluster_id": "C083",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9474,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105927",
+        "cluster_id": "C118",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9088,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105951",
+        "cluster_id": "C085",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9358,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105967",
+        "cluster_id": "C054",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9611,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC105974",
+        "cluster_id": "C060",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8847,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC105991",
+        "cluster_id": "C007",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9155,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8333333333333334,
+          "f1": 0.9090909090909091
+        },
+        "n_steps": 6,
+        "n_cited": 6,
+        "n_valid": 6
+      },
+      {
+        "ticket_id": "INC106001",
+        "cluster_id": "C040",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8749,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106016",
+        "cluster_id": "C128",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9278,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106019",
+        "cluster_id": "C044",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.964,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106024",
+        "cluster_id": "C079",
+        "hard_case": "vague",
+        "decision": "RECOMMEND",
+        "score": 0.9495,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106033",
+        "cluster_id": "C110",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9083,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106050",
+        "cluster_id": "C092",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.838,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106065",
+        "cluster_id": "C050",
+        "hard_case": "vague",
+        "decision": "RECOMMEND",
+        "score": 0.8266,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106097",
+        "cluster_id": "C114",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9432,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106103",
+        "cluster_id": "C025",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9413,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106106",
+        "cluster_id": "C066",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8956,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106109",
+        "cluster_id": "C028",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8831,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106119",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "ESCALATE",
+        "score": 0.3419,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC106132",
+        "cluster_id": "C085",
+        "hard_case": "vague",
+        "decision": "RECOMMEND",
+        "score": 0.8675,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106146",
+        "cluster_id": "C093",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9445,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106149",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "ESCALATE",
+        "score": 0.2472,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC106234",
+        "cluster_id": "C071",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9077,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.75,
+          "f1": 0.75
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106241",
+        "cluster_id": "C075",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8076,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106267",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "VERIFY",
+        "score": 0.7156,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106319",
+        "cluster_id": "C067",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8166,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106322",
+        "cluster_id": "C147",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9712,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106334",
+        "cluster_id": "C090",
+        "hard_case": "vague",
+        "decision": "RECOMMEND",
+        "score": 0.8943,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106355",
+        "cluster_id": "C088",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8749,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106358",
+        "cluster_id": "C084",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9665,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106363",
+        "cluster_id": "C104",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.899,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106386",
+        "cluster_id": "C037",
+        "hard_case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8387,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.625,
+          "f1": 0.7692307692307693
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC106413",
+        "cluster_id": "C148",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8445,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106418",
+        "cluster_id": "C006",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9283,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC106459",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.364,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC106512",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "ESCALATE",
+        "score": 0.3896,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC106517",
+        "cluster_id": "C103",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9067,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106556",
+        "cluster_id": "C120",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9317,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.75,
+          "f1": 0.75
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106565",
+        "cluster_id": "C059",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9237,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106580",
+        "cluster_id": "C026",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8855,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106594",
+        "cluster_id": "C048",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.958,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106668",
+        "cluster_id": "C142",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.7393,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC106672",
+        "cluster_id": "C035",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8785,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106678",
+        "cluster_id": "C027",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8808,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106680",
+        "cluster_id": "C094",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.8431,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.625,
+          "f1": 0.7692307692307693
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC106688",
+        "cluster_id": "C007",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9164,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC106699",
+        "cluster_id": "C088",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8822,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106713",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2703,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC106717",
+        "cluster_id": "C092",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.874,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC106754",
+        "cluster_id": "C029",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9488,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106763",
+        "cluster_id": "C131",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.787,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106779",
+        "cluster_id": "C007",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9334,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC106785",
+        "cluster_id": "C097",
+        "hard_case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8624,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.75,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC106811",
+        "cluster_id": "C079",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9562,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106831",
+        "cluster_id": "C074",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9517,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106845",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "VERIFY",
+        "score": 0.6354,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106874",
+        "cluster_id": "C039",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9402,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC106876",
+        "cluster_id": "C030",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9196,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106888",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2432,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC106932",
+        "cluster_id": "C080",
+        "hard_case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8641,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.75,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC106941",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.7344,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC106952",
+        "cluster_id": "C074",
+        "hard_case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.8601,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106960",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "ESCALATE",
+        "score": 0.3246,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC106977",
+        "cluster_id": "C012",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9027,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC106996",
+        "cluster_id": "C072",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.7852,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107003",
+        "cluster_id": "C073",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.912,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107027",
+        "cluster_id": "C080",
+        "hard_case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8334,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.75,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC107053",
+        "cluster_id": "",
+        "hard_case": "vague",
+        "decision": "ESCALATE",
+        "score": 0.3371,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "INC107062",
+        "cluster_id": "C093",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9048,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107127",
+        "cluster_id": "C092",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.8721,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107165",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.5791,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107188",
+        "cluster_id": "C043",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9122,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107193",
+        "cluster_id": "C011",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.8395,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC107200",
+        "cluster_id": "C061",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.7784,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC107264",
+        "cluster_id": "C049",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9355,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107329",
+        "cluster_id": "C103",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.936,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107340",
+        "cluster_id": "C031",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9043,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107363",
+        "cluster_id": "C058",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9646,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107365",
+        "cluster_id": "C063",
+        "hard_case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9401,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC107372",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.7568,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107399",
+        "cluster_id": "C053",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9598,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC107424",
+        "cluster_id": "C136",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.7928,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "INC107439",
+        "cluster_id": "C009",
+        "hard_case": "vague",
+        "decision": "RECOMMEND",
+        "score": 0.8661,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "INC107460",
+        "cluster_id": "C100",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8282,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "INC107480",
+        "cluster_id": "C056",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9313,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 0.75,
+          "f1": 0.75
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107487",
+        "cluster_id": "C021",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9584,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.8,
+          "precision": 1.0,
+          "f1": 0.888888888888889
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "INC107499",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.6806,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ201949",
+        "cluster_id": "C137",
+        "hard_case": "near_priority",
+        "decision": "VERIFY",
+        "score": 0.7945,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ201956",
+        "cluster_id": "C129",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9269,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ201969",
+        "cluster_id": "C076",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9604,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ201977",
+        "cluster_id": "C069",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.7904,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.7142857142857143,
+          "f1": 0.8333333333333333
+        },
+        "n_steps": 7,
+        "n_cited": 7,
+        "n_valid": 7
+      },
+      {
+        "ticket_id": "REQ201983",
+        "cluster_id": "C017",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8033,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "REQ201998",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2957,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "REQ202022",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.3821,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "REQ202025",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.3001,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "REQ202037",
+        "cluster_id": "C015",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.887,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202039",
+        "cluster_id": "C150",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8776,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202065",
+        "cluster_id": "C001",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.955,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "REQ202092",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2292,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "REQ202101",
+        "cluster_id": "C068",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.8789,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 8,
+        "n_cited": 8,
+        "n_valid": 8
+      },
+      {
+        "ticket_id": "REQ202112",
+        "cluster_id": "C014",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8464,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "REQ202126",
+        "cluster_id": "C018",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8576,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.8333333333333334,
+          "f1": 0.9090909090909091
+        },
+        "n_steps": 6,
+        "n_cited": 6,
+        "n_valid": 6
+      },
+      {
+        "ticket_id": "REQ202140",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2933,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "REQ202143",
+        "cluster_id": "C124",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9409,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202153",
+        "cluster_id": "C137",
+        "hard_case": "none",
+        "decision": "VERIFY",
+        "score": 0.7751,
+        "status": "conflicting_evidence",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 0.5714285714285714,
+          "f1": 0.7272727272727273
+        },
+        "n_steps": 7,
+        "n_cited": 7,
+        "n_valid": 7
+      },
+      {
+        "ticket_id": "REQ202165",
+        "cluster_id": "C121",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9483,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202180",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2427,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      },
+      {
+        "ticket_id": "REQ202188",
+        "cluster_id": "C119",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8967,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202199",
+        "cluster_id": "C107",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8389,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202239",
+        "cluster_id": "C005",
+        "hard_case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9501,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 5,
+        "n_cited": 5,
+        "n_valid": 5
+      },
+      {
+        "ticket_id": "REQ202248",
+        "cluster_id": "C130",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.7415,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "REQ202257",
+        "cluster_id": "C064",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8712,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "n_steps": 4,
+        "n_cited": 4,
+        "n_valid": 4
+      },
+      {
+        "ticket_id": "REQ202278",
+        "cluster_id": "C107",
+        "hard_case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8952,
+        "status": "recommended",
+        "has_path": true,
+        "recommended": true,
+        "source_correct": true,
+        "coverage": {
+          "recall": 0.75,
+          "precision": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "n_steps": 3,
+        "n_cited": 3,
+        "n_valid": 3
+      },
+      {
+        "ticket_id": "REQ202279",
+        "cluster_id": "",
+        "hard_case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.4001,
+        "status": "insufficient_evidence",
+        "has_path": false,
+        "recommended": false,
+        "source_correct": false,
+        "coverage": {
+          "recall": null,
+          "precision": null,
+          "f1": null
+        },
+        "n_steps": 0,
+        "n_cited": 0,
+        "n_valid": 0
+      }
+    ],
+    "generated_at": "2026-12-03T21:32:08"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "test": {
+    "recall5_ceiling": 0.5473,
+    "duplicates": {
+      "n_flags": 4,
+      "n_queries_flagged": 4,
+      "flag_precision": 1.0,
+      "n_eligible_queries": 3,
+      "eligible_ids": [
+        "INC107255",
+        "INC107358",
+        "INC107511"
+      ],
+      "flag_recall": 0.3333333333333333,
+      "flagged_decisions": {
+        "RECOMMEND": 3,
+        "VERIFY": 1
+      }
+    },
+    "latency": {
+      "p50_ms": 68,
+      "p95_ms": 87,
+      "n": 149
+    },
+    "invalid_citations": [],
+    "step_shape": {
+      "n_steps": 635,
+      "arrow_steps": 0,
+      "filler_steps": 10,
+      "n_recommended_with_path": 138,
+      "single_step_first_path": 0
+    }
+  },
+  "val": {
+    "recall5_ceiling": 0.5296,
+    "duplicates": {
+      "n_flags": 2,
+      "n_queries_flagged": 2,
+      "flag_precision": 1.0,
+      "n_eligible_queries": 3,
+      "eligible_ids": [
+        "INC107399",
+        "INC107460",
+        "INC107480"
+      ],
+      "flag_recall": 0.0,
+      "flagged_decisions": {
+        "RECOMMEND": 2
+      }
+    },
+    "latency": {
+      "p50_ms": 70,
+      "p95_ms": 89,
+      "n": 149
+    },
+    "invalid_citations": [],
+    "step_shape": {
+      "n_steps": 621,
+      "arrow_steps": 0,
+      "filler_steps": 4,
+      "n_recommended_with_path": 135,
+      "single_step_first_path": 0
+    }
+  }
+}

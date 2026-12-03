@@ -1,0 +1,189 @@
+ticket_id,hard_case,gate_decision,gate_score,title,description,recommended_steps,citations,relevant_1to5,actionable_1to5,supported_1to5,comment
+INC105818,conflicting,RECOMMEND,0.9513,Issue with domain ID: account locked out repeatedly since pwd change,"good morning, caller: software engineer, manila site, device lenovo thinkpad t14. constant lockouts on the domain user id since this morning. not sure if related, last month i had 'first day, cannot log in with the passcode from hr'. lockout happens even when the laptop is off. the phone still syncs corporate mail. please reply to [EMAIL]. low priority - more of a nuisance. cheers","1. Unlock the account in ADUC
+2. Use the Account Lockout Status tool to find the source DC and caller computer (event 4740)
+3. Identify the ActiveSync device in the Exchange admin center mobile device list
+4. Monitor lockout events for 24 hours
+5. Have the user update the password in the phone mail app or remove and re-add the account
+6. Monitored 24h - no recurrence","1. INC102809: ""unlock the account in ADUC""
+2. INC102809: ""use the Account Lockout Status tool to find the source DC and caller computer (event 4740)""
+3. INC102809: ""identify the ActiveSync device in the Exchange admin center mobile device list""
+4. INC102809: ""monitor lockout events for 24 hours""
+5. INC102809: ""have the user update the password in the phone mail app or remove and re-add the account""
+6. INC102809: ""Monitored 24h - no recurrence""",,,,
+INC105601,conflicting,VERIFY,0.8127,VPN unstable connection since this morning,"Working remotely on my Dell Latitude 7440. GlobalProtect unstable connection since this morning. Happens on home broadband. Reconnects automatically. Tried on another network, same result. No rush, whenever you get a chance.","1. Collect GlobalProtect logs (PanGPS.log)
+2. Set the client to SSL only / reduce MTU to 1300 on the adapter
+3. Ask the user to reboot the home router
+4. Monitor the connection for a day
+5. Collect GlobalProtect logs
+6. Upgrade GlobalProtect to the latest approved version
+7. Reboot the laptop
+8. Monitor the connection for a day","1. INC104637: ""Collect GlobalProtect logs (PanGPS.log)""
+2. INC104637: ""Set the client to SSL only / reduce MTU to 1300 on the adapter""
+3. INC104637: ""Ask the user to reboot the home router""
+4. INC104637: ""Monitor the connection for a day""
+5. INC104470: ""collect GlobalProtect logs""
+6. INC104470: ""upgrade GlobalProtect to the latest approved version""
+7. INC104470: ""reboot the laptop""
+8. INC104470: ""monitor the connection for a day""",,,,
+INC105698,decoy,RECOMMEND,0.9261,Connected but no internet on internal sites,"Dear IT, Home WiFi works and GlobalProtect says connected, but intranet and internal apps don't resolve. Google loads fine. Logged off and on again, didn't help. Colleagues are not affected, just me. Very urgent, customer demo blocked. temp password: [SECRET]","1. Run ipconfig /all to check DNS servers on the VPN adapter
+2. Set the VPN adapter interface metric lower than Wi-Fi
+3. Flush DNS cache
+4. Reconnect and test internal sites","1. INC100967: ""Run ipconfig /all to check DNS servers on the VPN adapter""
+2. INC100967: ""Set the VPN adapter interface metric lower than Wi-Fi""
+3. INC100967: ""Flush DNS cache""
+4. INC100967: ""Reconnect and test internal sites""",,,,
+INC105856,decoy,VERIFY,0.8091,3rd floor printer offline - network?,"Hi, this is from the Logistics team in London. The printer on the 3rd floor shows offline in the print queue. WiFi on the floor is fine, only the printer seems unreachable. Tried on another network, same result. Whole team of ~15 people cannot work. Thank you!","1. Restart the Print Spooler service
+2. Purge the local spool folder
+3. Re-add the printer
+4. Test print
+5. Print a configuration page to get the current IP
+6. Update the printer port on the print server
+7. Test print","1. INC100197: ""Restart the Print Spooler service""
+2. INC100197: ""Purge the local spool folder""
+3. INC100197: ""Re-add the printer""
+4. INC100197: ""Test print""
+5. INC101938: ""print a configuration page to get the current IP""
+6. INC101938: ""update the printer port on the print server""
+7. INC101938: ""test print""",,,,
+INC106050,near_priority,RECOMMEND,0.838,The laptop takes ages to start following the upgrade last night,"requester reports that the laptop freezing. symptoms: disk almost at capacity. tried on another network, same result. whole team of ~15 people can't work","1. Check Task Manager for disk/CPU
+2. Free disk space with Storage Sense
+3. Disable unnecessary startup apps
+4. Execute pending Windows updates and reboot","1. INC103110: ""check Task Manager for disk/CPU""
+2. INC103110: ""free disk space with Storage Sense""
+3. INC103110: ""disable unnecessary startup apps""
+4. INC103110: ""execute pending Windows updates and reboot""",,,,
+INC105401,near_priority,VERIFY,0.7935,Cannot permissions S: drive,"Customer reports that the system mapping lost. Symptoms: other colleagues fine. Tried on another network, same result. Production is down for everyone. Very urgent, customer demo blocked. Regards, Lukas","1. Confirm outage from monitoring
+2. Raise ticket with ISP and get ETA
+3. Fail over to the 4G backup link
+4. Communicate updates to the site
+5. Check the drive mapping path
+6. Delete the old mapping
+7. Map the drive to the DFS namespace path
+8. Verified access","1. INC103119: ""Confirm outage from monitoring""
+2. INC103119: ""Raise ticket with ISP and get ETA""
+3. INC103119: ""Fail over to the 4G backup link""
+4. INC103119: ""Communicate updates to the site""
+5. INC100446: ""check the drive mapping path""
+6. INC100446: ""delete the old mapping""
+7. INC100446: ""map the drive to the DFS namespace path""
+8. INC100446: ""verified access""",,,,
+INC105406,none,RECOMMEND,0.9093,Server unresponsive due to CPU,"Requester reports that app server CPU spike. Caller: payroll specialist, Krakow site, device HP EliteBook 840. Symptoms: monitoring raised a CPU threshold alert; CPU pinned for an hour. Rebooted twice, no change. Whole team of ~15 people unable to work. Please reply to [EMAIL]. Quarter-end close is blocked, urgent.","1. Found the process with top/Task Manager
+2. Collect thread dump
+3. Fix retry configuration
+4. Bounce the process. Cause: Runaway integration process stuck in a retry loop. Monitored 24h
+5. No recurrence","1. INC103435: ""Found the process with top/Task Manager""
+2. INC103435: ""Collect thread dump""
+3. INC103435: ""Fix retry configuration""
+4. INC103435: ""Bounce the process. Cause: Runaway integration process stuck in a retry loop. Monitored 24h""
+5. INC103435: ""no recurrence""",,,,
+INC105551,none,VERIFY,0.7722,"Cant load files, ransom message","User is a legal counsel at Singapore, working from home today. File share docs renamed with strange extension for the last two days. A colleague said it might be like 'whole site cannot reach anything', not sure. Kicked off an hour ago. This is affecting all sites, business critical. pls help","1. Isolate affected device
+2. Restore from snapshots
+3. Forensic analysis
+4. Report
+5. Isolate affected device
+6. Restore from snapshots
+7. Forensic analysis
+8. Report","1. INC102796: ""Isolate affected device""
+2. INC102796: ""Restore from snapshots""
+3. INC102796: ""Forensic analysis""
+4. INC102796: ""Report""
+5. INC102882: ""Isolate affected device""
+6. INC102882: ""Restore from snapshots""
+7. INC102882: ""Forensic analysis""
+8. INC102882: ""Report""",,,,
+INC106459,out_of_scope,ESCALATE,0.364,Coupa PO approval stuck,Purchase order approval in Coupa is stuck in pending for 3 days. Cheers,,,,,,
+INC106941,out_of_scope,VERIFY,0.7344,Workday expense report fails with error 500,I'm a software engineer in the London office. Submitting an expense report in Workday gives HTTP 500 after clicking submit. Cheers,"1. Checked the reporting service logs for OutOfMemoryError
+2. Increase the reporting service heap (-Xmx) per vendor guidance
+3. Bounce the reporting service in a quiet window","1. INC102708: ""Checked the reporting service logs for OutOfMemoryError""
+2. INC102708: ""Increase the reporting service heap (-Xmx) per vendor guidance""
+3. INC102708: ""Bounce the reporting service in a quiet window""",,,,
+INC106119,vague,ESCALATE,0.3419,issue with computer,issue with my computer,,,,,,
+INC105654,vague,RECOMMEND,0.8042,outlook keeps asking pwd,outlook asking for password again. pls fix,"1. Close Outlook
+2. Delete MicrosoftOffice16 entries from Windows Credential Manager
+3. Sign out of the Office account and sign back in
+4. Reopen Outlook and enter the new password once","1. INC102927: ""Close Outlook""
+2. INC102927: ""Delete MicrosoftOffice16 entries from Windows Credential Manager""
+3. INC102927: ""Sign out of the Office account and sign back in""
+4. INC102927: ""Reopen Outlook and enter the new password once""",,,,
+INC105898,vague,VERIFY,0.8299,printer offline,printer offline again,"1. Print a configuration page to get the current IP
+2. Update the printer port on the print server
+3. Test print
+4. Restart the Print Spooler service
+5. Purge the local spool folder
+6. Re-add the printer
+7. Test print","1. INC101938: ""print a configuration page to get the current IP""
+2. INC101938: ""update the printer port on the print server""
+3. INC101938: ""test print""
+4. INC100197: ""Restart the Print Spooler service""
+5. INC100197: ""Purge the local spool folder""
+6. INC100197: ""Re-add the printer""
+7. INC100197: ""Test print""",,,,
+INC105880,conflicting,RECOMMEND,0.7928,Vpn unstable connection,"Hello, Vpn unstable connection. Symptoms: large downloads trigger it. Already tried restarting. A colleague said it might be like 'GlobalProtect not able to reach, cert expired', not sure. This started since Monday and is getting in the way of daily work. Box: srv-app-32.corp-example.local. Single user affected, others are fine. Regards, Grace","1. Check the machine certificate in certlm.msc (Personal > Certificates)
+2. Connect the laptop to the office network or the pre-logon tunnel
+3. Ran gpupdate /force and certutil -pulse to renew
+4. Reconnect to GlobalProtect","1. INC102797: ""Check the machine certificate in certlm.msc (Personal > Certificates)""
+2. INC102797: ""Connect the laptop to the office network or the pre-logon tunnel""
+3. INC102797: ""Ran gpupdate /force and certutil -pulse to renew""
+4. INC102797: ""Reconnect to GlobalProtect""",,,,
+INC105860,conflicting,VERIFY,0.8612,"Cannot print, the printer displays offline",Printer says offline on floor. Printer display looks normal. Only affecting me.,"1. Reboot the Print Spooler service
+2. Wipe the local spool folder
+3. Re-add the printer
+4. Test print
+5. Print a configuration page to get the current IP
+6. Refresh the printer port on the print server
+7. Set a DHCP reservation
+8. Test print","1. INC104351: ""Reboot the Print Spooler service""
+2. INC104351: ""Wipe the local spool folder""
+3. INC104351: ""Re-add the printer""
+4. INC104351: ""Test print""
+5. INC102993: ""Print a configuration page to get the current IP""
+6. INC102993: ""Refresh the printer port on the print server""
+7. INC102993: ""Set a DHCP reservation""
+8. INC102993: ""Test print""",,,,
+INC105707,decoy,RECOMMEND,0.9588,Account locked out again,"good morning, caller: project manager, manila site, device lenovo thinkpad t14. account locked again - not windows, windows is fine. it's sap saying user is locked after i tried my old password. cleared the browser cache already. Colleagues are not affected, just me. Cheers","1. Check user identity and SAP client
+2. Open SU01, check the lock status (locked by incorrect logons vs admin lock)
+3. Unlocked the user and set a new initial password if requested
+4. Ask the user to log on and set a permanent password
+5. If locked by admin, confirm with the role owner before unlocking","1. INC102714: ""Check user identity and SAP client""
+2. INC102714: ""Open SU01, check the lock status (locked by incorrect logons vs admin lock)""
+3. INC102714: ""Unlocked the user and set a new initial password if requested""
+4. INC102714: ""Ask the user to log on and set a permanent password""
+5. INC102714: ""If locked by admin, confirm with the role owner before unlocking""",,,,
+INC106109,near_priority,RECOMMEND,0.8831,Help - payslip PDF generation dies,"User reports that Payroll Portal dies when running the bulk payslip report. Raised on behalf of a software engineer in Logistics. Symptoms: the payroll team is blocked. Colleagues are not affected, just me. Not urgent. Payroll data for the region is involved. Thanks","1. Check the reporting service logs for OutOfMemoryError
+2. Increase the reporting service heap (-Xmx) per vendor guidance
+3. Restart the reporting service in a quiet window
+4. Rerun the bulk report and confirm PDFs generate","1. INC100447: ""Check the reporting service logs for OutOfMemoryError""
+2. INC100447: ""Increase the reporting service heap (-Xmx) per vendor guidance""
+3. INC100447: ""Restart the reporting service in a quiet window""
+4. INC100447: ""Rerun the bulk report and confirm PDFs generate""",,,,
+REQ201949,near_priority,VERIFY,0.7945,Question about an e-mail from HR,"Good morning, Raised on behalf of a procurement officer in Finance. Should I click this link. Symptoms: forwarding for review; asks to update details. Outage across all locations. Call me back on [PHONE]. Very urgent, customer demo blocked.","1. Review the email headers
+2. Confirm legitimacy with the sender team
+3. Point to phishing awareness page
+4. Reply to the user with guidance","1. REQ201872: ""Review the email headers""
+2. REQ201872: ""Confirm legitimacy with the sender team""
+3. REQ201872: ""Point to phishing awareness page""
+4. REQ201872: ""Reply to the user with guidance""",,,,
+INC105440,none,RECOMMEND,0.8937,Machine: camera shows black,"Dear IT, Hi, this is from the Logistics team in London. Camera gives black for the last two days. Other participants only see initials in calls. It says: We can't find your camera Just this one user impacted; workaround is to use a colleague's PC. Thanks","1. Review the privacy shutter
+2. Enable camera in Device Manager
+3. Reinstall camera driver
+4. Test in Camera app","1. INC101484: ""review the privacy shutter""
+2. INC101484: ""enable camera in Device Manager""
+3. INC101484: ""reinstall camera driver""
+4. INC101484: ""test in Camera app""",,,,
+INC105552,none,VERIFY,0.7722,URGENT: unable to move ticket to done in jira,"Jira status change failure. Started after workflow change. A colleague said it might be like 'JIRA gives CAPTCHA and will not let the user sign-in', not sure. Multiple users on the 4th floor are reporting this. Please reply to [EMAIL]. Very urgent, customer demo blocked.","1. Identify the workflow and transition from the error
+2. Add the required field to the transition screen or remove the validator
+3. Publish the workflow draft
+4. Retest the transition
+5. Confirm user identity
+6. In Jira admin > User management, reset failed login count for the user
+7. Ask the user to use the SSO login button instead of the local form
+8. Clear saved Jira passwords in the browser and IDE plugins. Cause: Jira's local login counter exceeded the CAPTCHA threshold after an old password was used through the REST client/browser. Monitored 24h
+9. No recurrence","1. INC100694: ""Identify the workflow and transition from the error""
+2. INC100694: ""Add the required field to the transition screen or remove the validator""
+3. INC100694: ""Publish the workflow draft""
+4. INC100694: ""Retest the transition""
+5. INC102775: ""Confirm user identity""
+6. INC102775: ""In Jira admin > User management, reset failed login count for the user""
+7. INC102775: ""Ask the user to use the SSO login button instead of the local form""
+8. INC102775: ""Clear saved Jira passwords in the browser and IDE plugins. Cause: Jira's local login counter exceeded the CAPTCHA threshold after an old password was used through the REST client/browser. Monitored 24h""
+9. INC102775: ""no recurrence""",,,,

@@ -41,6 +41,7 @@ class Settings:
     dup_window_days: int = int(os.getenv("DUP_WINDOW_DAYS", 7))
     gate_recommend: float = _float("GATE_RECOMMEND", 0.70)
     gate_verify: float = _float("GATE_VERIFY", 0.45)
+    gate_min_sim: float = _float("GATE_MIN_SIM", 0.60)   # RECOMMEND needs a close precedent (tuned on val)
 
     api_url: str = os.getenv("API_URL", "http://127.0.0.1:8000")
 

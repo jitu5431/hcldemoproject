@@ -1,0 +1,3092 @@
+{
+  "test": {
+    "split": "test",
+    "n": 150,
+    "decision_counts": {
+      "RECOMMEND": 108,
+      "VERIFY": 30,
+      "ESCALATE": 12
+    },
+    "decision_by_case": {
+      "conflicting": {
+        "n": 13,
+        "RECOMMEND": 8,
+        "VERIFY": 5,
+        "ESCALATE": 0
+      },
+      "decoy": {
+        "n": 16,
+        "RECOMMEND": 13,
+        "VERIFY": 3,
+        "ESCALATE": 0
+      },
+      "near_priority": {
+        "n": 13,
+        "RECOMMEND": 11,
+        "VERIFY": 2,
+        "ESCALATE": 0
+      },
+      "none": {
+        "n": 80,
+        "RECOMMEND": 70,
+        "VERIFY": 10,
+        "ESCALATE": 0
+      },
+      "out_of_scope": {
+        "n": 14,
+        "RECOMMEND": 0,
+        "VERIFY": 5,
+        "ESCALATE": 9
+      },
+      "vague_no_cluster": {
+        "n": 7,
+        "RECOMMEND": 0,
+        "VERIFY": 4,
+        "ESCALATE": 3
+      },
+      "vague_with_cluster": {
+        "n": 7,
+        "RECOMMEND": 6,
+        "VERIFY": 1,
+        "ESCALATE": 0
+      }
+    },
+    "fallback": {
+      "hard_case_definition": [
+        "out_of_scope",
+        "vague_no_cluster",
+        "conflicting"
+      ],
+      "fallback_rate_hard": 0.7647,
+      "n_hard": 34,
+      "fallback_rate_by_hard_case": {
+        "out_of_scope": 1.0,
+        "vague_no_cluster": 1.0,
+        "conflicting": 0.3846
+      },
+      "escalate_rate_by_hard_case": {
+        "out_of_scope": 0.6429,
+        "vague_no_cluster": 0.4286,
+        "conflicting": 0.0
+      },
+      "false_fallback_rate_clean": 0.125,
+      "false_escalate_rate_clean": 0.0,
+      "n_clean": 80,
+      "conflict_detection_rate": 0.3846,
+      "false_conflict_rate_clean": 0.1,
+      "out_of_scope_recommended": [],
+      "out_of_scope_not_escalated": [
+        "INC105661",
+        "INC105849",
+        "INC106605",
+        "INC107239",
+        "REQ201978"
+      ],
+      "clean_not_recommended": [
+        "INC105486",
+        "INC105577",
+        "INC105743",
+        "INC105796",
+        "INC106192",
+        "INC106371",
+        "INC106596",
+        "INC107255",
+        "INC107272",
+        "REQ202115"
+      ]
+    },
+    "calibration": {
+      "correct_definition": "first path's supporting sources are a majority in the gold cluster",
+      "ece_10bins": 0.0928,
+      "bins": [
+        {
+          "lo": 0.0,
+          "hi": 0.1,
+          "n": 0,
+          "mean_score": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.1,
+          "hi": 0.2,
+          "n": 1,
+          "mean_score": 0.1502,
+          "accuracy": 0.0
+        },
+        {
+          "lo": 0.2,
+          "hi": 0.3,
+          "n": 7,
+          "mean_score": 0.2633,
+          "accuracy": 0.0
+        },
+        {
+          "lo": 0.3,
+          "hi": 0.4,
+          "n": 3,
+          "mean_score": 0.3434,
+          "accuracy": 0.0
+        },
+        {
+          "lo": 0.4,
+          "hi": 0.5,
+          "n": 1,
+          "mean_score": 0.4339,
+          "accuracy": 0.0
+        },
+        {
+          "lo": 0.5,
+          "hi": 0.6,
+          "n": 1,
+          "mean_score": 0.5938,
+          "accuracy": 0.0
+        },
+        {
+          "lo": 0.6,
+          "hi": 0.7,
+          "n": 5,
+          "mean_score": 0.6688,
+          "accuracy": 0.2
+        },
+        {
+          "lo": 0.7,
+          "hi": 0.8,
+          "n": 18,
+          "mean_score": 0.7687,
+          "accuracy": 0.7778
+        },
+        {
+          "lo": 0.8,
+          "hi": 0.9,
+          "n": 58,
+          "mean_score": 0.852,
+          "accuracy": 0.9138
+        },
+        {
+          "lo": 0.9,
+          "hi": 1.0,
+          "n": 56,
+          "mean_score": 0.9326,
+          "accuracy": 1.0
+        }
+      ],
+      "reliability_png": "reports/figures/reliability_gate_test.png"
+    },
+    "bucket_accuracy": {
+      "RECOMMEND": {
+        "n": 108,
+        "share_correct": 0.9907,
+        "mean_score": 0.8903
+      },
+      "VERIFY": {
+        "n": 30,
+        "share_correct": 0.5667,
+        "mean_score": 0.7753
+      },
+      "ESCALATE": {
+        "n": 12,
+        "share_correct": 0.0,
+        "mean_score": 0.2881
+      }
+    },
+    "buckets_monotonic": true,
+    "per_ticket": [
+      {
+        "ticket_id": "INC105434",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8706,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105448",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.8876,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105457",
+        "case": "near_priority",
+        "decision": "VERIFY",
+        "score": 0.7466,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105462",
+        "case": "vague_no_cluster",
+        "decision": "VERIFY",
+        "score": 0.663,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105471",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8266,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105486",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.5938,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105491",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.77,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105497",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.8982,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105499",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.92,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105507",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9041,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105508",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.923,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105529",
+        "case": "vague_with_cluster",
+        "decision": "RECOMMEND",
+        "score": 0.8613,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105535",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9435,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105542",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9416,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105545",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9231,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105558",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9355,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105566",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.7104,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105572",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8858,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105575",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.91,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105577",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.8454,
+        "status": "conflicting_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105595",
+        "case": "vague_no_cluster",
+        "decision": "ESCALATE",
+        "score": 0.1502,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105600",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2899,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105615",
+        "case": "decoy",
+        "decision": "VERIFY",
+        "score": 0.7996,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105620",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9267,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105642",
+        "case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8209,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105646",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8532,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105661",
+        "case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.6547,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105662",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8386,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105676",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.8896,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105683",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9335,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105686",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9313,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105720",
+        "case": "vague_with_cluster",
+        "decision": "RECOMMEND",
+        "score": 0.8416,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105736",
+        "case": "decoy",
+        "decision": "VERIFY",
+        "score": 0.7851,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105743",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.8272,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105776",
+        "case": "vague_with_cluster",
+        "decision": "VERIFY",
+        "score": 0.7664,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105787",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9082,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105796",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.6927,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105803",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8654,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105821",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.913,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105831",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9267,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105845",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8316,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105849",
+        "case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.8216,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105858",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8975,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105875",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9518,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": true
+      },
+      {
+        "ticket_id": "INC105888",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.931,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105902",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2652,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105937",
+        "case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8269,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105955",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9593,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105958",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.7255,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105993",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8055,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106037",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.8968,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106042",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9184,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106056",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.3604,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106068",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9417,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106077",
+        "case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8218,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106126",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9559,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106138",
+        "case": "near_priority",
+        "decision": "VERIFY",
+        "score": 0.709,
+        "status": "conflicting_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106163",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2717,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106168",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9299,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106170",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9422,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106192",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.8686,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106201",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8935,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106261",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9546,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106283",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.8247,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106305",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.801,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106329",
+        "case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8785,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106348",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8376,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106371",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.8036,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106394",
+        "case": "vague_no_cluster",
+        "decision": "VERIFY",
+        "score": 0.8166,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106409",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9372,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106417",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9602,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106425",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8731,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106439",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9289,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106452",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9417,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106469",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.8114,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106473",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9201,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106492",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8693,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106499",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.922,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106508",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.942,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106524",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8196,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106571",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8749,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106587",
+        "case": "vague_no_cluster",
+        "decision": "ESCALATE",
+        "score": 0.4339,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106596",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.8398,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106605",
+        "case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.7864,
+        "status": "conflicting_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106633",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.832,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106638",
+        "case": "vague_with_cluster",
+        "decision": "RECOMMEND",
+        "score": 0.9129,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106682",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9146,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106696",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9474,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106697",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8265,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106733",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8879,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106742",
+        "case": "vague_no_cluster",
+        "decision": "VERIFY",
+        "score": 0.6355,
+        "status": "conflicting_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106743",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9391,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106746",
+        "case": "vague_with_cluster",
+        "decision": "RECOMMEND",
+        "score": 0.8367,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106771",
+        "case": "decoy",
+        "decision": "VERIFY",
+        "score": 0.8021,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106778",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2789,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106804",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9171,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106853",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9368,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106945",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9254,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106963",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9271,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107008",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9447,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107011",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.7921,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107067",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9489,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107106",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8978,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107115",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9541,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107129",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8855,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107130",
+        "case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8072,
+        "status": "conflicting_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107158",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.929,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107201",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9087,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107215",
+        "case": "vague_no_cluster",
+        "decision": "ESCALATE",
+        "score": 0.3238,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107223",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.763,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107239",
+        "case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.7888,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107255",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.7853,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": true
+      },
+      {
+        "ticket_id": "INC107272",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.7965,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107276",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.977,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": true
+      },
+      {
+        "ticket_id": "INC107282",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.7913,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107290",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.8027,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107298",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8955,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107312",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8256,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107337",
+        "case": "vague_with_cluster",
+        "decision": "RECOMMEND",
+        "score": 0.8228,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107344",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.3461,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107358",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8808,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107377",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8871,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107395",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2292,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107409",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9317,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107422",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9345,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107438",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.8362,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107443",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.895,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107473",
+        "case": "vague_no_cluster",
+        "decision": "VERIFY",
+        "score": 0.7794,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107481",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9149,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107508",
+        "case": "vague_with_cluster",
+        "decision": "RECOMMEND",
+        "score": 0.8901,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107511",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8453,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ201963",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8188,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ201978",
+        "case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.6982,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ201986",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.951,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ201994",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9183,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202017",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8993,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202023",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8949,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202054",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9532,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202060",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8282,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202089",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9541,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202115",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.7991,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202147",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9095,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202162",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2736,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202178",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.922,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202189",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.891,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202195",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2347,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202200",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9311,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": true
+      },
+      {
+        "ticket_id": "REQ202228",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.7419,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202265",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9337,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202269",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9116,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      }
+    ],
+    "generated_at": "2026-12-03T21:31:54"
+  },
+  "val": {
+    "split": "val",
+    "n": 150,
+    "decision_counts": {
+      "VERIFY": 28,
+      "RECOMMEND": 107,
+      "ESCALATE": 15
+    },
+    "decision_by_case": {
+      "conflicting": {
+        "n": 13,
+        "RECOMMEND": 6,
+        "VERIFY": 7,
+        "ESCALATE": 0
+      },
+      "decoy": {
+        "n": 16,
+        "RECOMMEND": 15,
+        "VERIFY": 1,
+        "ESCALATE": 0
+      },
+      "near_priority": {
+        "n": 13,
+        "RECOMMEND": 11,
+        "VERIFY": 2,
+        "ESCALATE": 0
+      },
+      "none": {
+        "n": 80,
+        "RECOMMEND": 69,
+        "VERIFY": 11,
+        "ESCALATE": 0
+      },
+      "out_of_scope": {
+        "n": 14,
+        "RECOMMEND": 0,
+        "VERIFY": 4,
+        "ESCALATE": 10
+      },
+      "vague_no_cluster": {
+        "n": 7,
+        "RECOMMEND": 0,
+        "VERIFY": 2,
+        "ESCALATE": 5
+      },
+      "vague_with_cluster": {
+        "n": 7,
+        "RECOMMEND": 6,
+        "VERIFY": 1,
+        "ESCALATE": 0
+      }
+    },
+    "fallback": {
+      "hard_case_definition": [
+        "out_of_scope",
+        "vague_no_cluster",
+        "conflicting"
+      ],
+      "fallback_rate_hard": 0.8235,
+      "n_hard": 34,
+      "fallback_rate_by_hard_case": {
+        "out_of_scope": 1.0,
+        "vague_no_cluster": 1.0,
+        "conflicting": 0.5385
+      },
+      "escalate_rate_by_hard_case": {
+        "out_of_scope": 0.7143,
+        "vague_no_cluster": 0.7143,
+        "conflicting": 0.0
+      },
+      "false_fallback_rate_clean": 0.1375,
+      "false_escalate_rate_clean": 0.0,
+      "n_clean": 80,
+      "conflict_detection_rate": 0.5385,
+      "false_conflict_rate_clean": 0.1375,
+      "out_of_scope_recommended": [],
+      "out_of_scope_not_escalated": [
+        "INC106941",
+        "INC107165",
+        "INC107372",
+        "INC107499"
+      ],
+      "clean_not_recommended": [
+        "INC105551",
+        "INC105552",
+        "INC105590",
+        "INC105635",
+        "INC105734",
+        "INC106668",
+        "INC106680",
+        "INC107424",
+        "REQ201977",
+        "REQ202101",
+        "REQ202153"
+      ]
+    },
+    "calibration": {
+      "correct_definition": "first path's supporting sources are a majority in the gold cluster",
+      "ece_10bins": 0.1393,
+      "bins": [
+        {
+          "lo": 0.0,
+          "hi": 0.1,
+          "n": 0,
+          "mean_score": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.1,
+          "hi": 0.2,
+          "n": 0,
+          "mean_score": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.2,
+          "hi": 0.3,
+          "n": 7,
+          "mean_score": 0.2602,
+          "accuracy": 0.0
+        },
+        {
+          "lo": 0.3,
+          "hi": 0.4,
+          "n": 7,
+          "mean_score": 0.3485,
+          "accuracy": 0.0
+        },
+        {
+          "lo": 0.4,
+          "hi": 0.5,
+          "n": 1,
+          "mean_score": 0.4001,
+          "accuracy": 0.0
+        },
+        {
+          "lo": 0.5,
+          "hi": 0.6,
+          "n": 1,
+          "mean_score": 0.5791,
+          "accuracy": 0.0
+        },
+        {
+          "lo": 0.6,
+          "hi": 0.7,
+          "n": 2,
+          "mean_score": 0.658,
+          "accuracy": 0.0
+        },
+        {
+          "lo": 0.7,
+          "hi": 0.8,
+          "n": 18,
+          "mean_score": 0.7697,
+          "accuracy": 0.6111
+        },
+        {
+          "lo": 0.8,
+          "hi": 0.9,
+          "n": 54,
+          "mean_score": 0.8591,
+          "accuracy": 1.0
+        },
+        {
+          "lo": 0.9,
+          "hi": 1.0,
+          "n": 60,
+          "mean_score": 0.9354,
+          "accuracy": 1.0
+        }
+      ],
+      "reliability_png": "reports/figures/reliability_gate_val.png"
+    },
+    "bucket_accuracy": {
+      "RECOMMEND": {
+        "n": 107,
+        "share_correct": 0.9813,
+        "mean_score": 0.8995
+      },
+      "VERIFY": {
+        "n": 28,
+        "share_correct": 0.7143,
+        "mean_score": 0.7865
+      },
+      "ESCALATE": {
+        "n": 15,
+        "share_correct": 0.0,
+        "mean_score": 0.3107
+      }
+    },
+    "buckets_monotonic": true,
+    "per_ticket": [
+      {
+        "ticket_id": "INC105401",
+        "case": "near_priority",
+        "decision": "VERIFY",
+        "score": 0.7935,
+        "status": "conflicting_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105406",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9093,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105440",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8937,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105469",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8944,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105503",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9415,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105517",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9636,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105528",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9703,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105551",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.7722,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105552",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.7722,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105590",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.7481,
+        "status": "conflicting_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105598",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9107,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105601",
+        "case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8127,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105608",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9271,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105627",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.921,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105635",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.8622,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105654",
+        "case": "vague_with_cluster",
+        "decision": "RECOMMEND",
+        "score": 0.8042,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105670",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9459,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105680",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.7852,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105698",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9261,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105707",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9588,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105716",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8584,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105729",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8324,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105734",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.8085,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105748",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9044,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105756",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8855,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105770",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8805,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105775",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9126,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105812",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9261,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105818",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9513,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105838",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8742,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105840",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8782,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105856",
+        "case": "decoy",
+        "decision": "VERIFY",
+        "score": 0.8091,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105860",
+        "case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8612,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105880",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.7928,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105896",
+        "case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8372,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105898",
+        "case": "vague_with_cluster",
+        "decision": "VERIFY",
+        "score": 0.8299,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105911",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9046,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105913",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9474,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105927",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9088,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105951",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9358,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105967",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9611,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105974",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8847,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC105991",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9155,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106001",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8749,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106016",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9278,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106019",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.964,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106024",
+        "case": "vague_with_cluster",
+        "decision": "RECOMMEND",
+        "score": 0.9495,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106033",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9083,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106050",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.838,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106065",
+        "case": "vague_with_cluster",
+        "decision": "RECOMMEND",
+        "score": 0.8266,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106097",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9432,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106103",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9413,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106106",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8956,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106109",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8831,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106119",
+        "case": "vague_no_cluster",
+        "decision": "ESCALATE",
+        "score": 0.3419,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106132",
+        "case": "vague_with_cluster",
+        "decision": "RECOMMEND",
+        "score": 0.8675,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106146",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9445,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106149",
+        "case": "vague_no_cluster",
+        "decision": "ESCALATE",
+        "score": 0.2472,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106234",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9077,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106241",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8076,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106267",
+        "case": "vague_no_cluster",
+        "decision": "VERIFY",
+        "score": 0.7156,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106319",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8166,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106322",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9712,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": true
+      },
+      {
+        "ticket_id": "INC106334",
+        "case": "vague_with_cluster",
+        "decision": "RECOMMEND",
+        "score": 0.8943,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106355",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8749,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106358",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9665,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": true
+      },
+      {
+        "ticket_id": "INC106363",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.899,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106386",
+        "case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8387,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106413",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8445,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106418",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9283,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106459",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.364,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106512",
+        "case": "vague_no_cluster",
+        "decision": "ESCALATE",
+        "score": 0.3896,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106517",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9067,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106556",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9317,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106565",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9237,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106580",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8855,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106594",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.958,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106668",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.7393,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106672",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8785,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106678",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8808,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106680",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.8431,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106688",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9164,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106699",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8822,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106713",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2703,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106717",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.874,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106754",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9488,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106763",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.787,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106779",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9334,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106785",
+        "case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8624,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106811",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9562,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106831",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.9517,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106845",
+        "case": "vague_no_cluster",
+        "decision": "VERIFY",
+        "score": 0.6354,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106874",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9402,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106876",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9196,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106888",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2432,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106932",
+        "case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8641,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106941",
+        "case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.7344,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106952",
+        "case": "conflicting",
+        "decision": "RECOMMEND",
+        "score": 0.8601,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106960",
+        "case": "vague_no_cluster",
+        "decision": "ESCALATE",
+        "score": 0.3246,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106977",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9027,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC106996",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.7852,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107003",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.912,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107027",
+        "case": "conflicting",
+        "decision": "VERIFY",
+        "score": 0.8334,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107053",
+        "case": "vague_no_cluster",
+        "decision": "ESCALATE",
+        "score": 0.3371,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107062",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9048,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107127",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.8721,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107165",
+        "case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.5791,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107188",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9122,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107193",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.8395,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107200",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.7784,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107264",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9355,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107329",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.936,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107340",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9043,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107363",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9646,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107365",
+        "case": "decoy",
+        "decision": "RECOMMEND",
+        "score": 0.9401,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107372",
+        "case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.7568,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107399",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9598,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107424",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.7928,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107439",
+        "case": "vague_with_cluster",
+        "decision": "RECOMMEND",
+        "score": 0.8661,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107460",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8282,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107480",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9313,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107487",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9584,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "INC107499",
+        "case": "out_of_scope",
+        "decision": "VERIFY",
+        "score": 0.6806,
+        "status": "recommended",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ201949",
+        "case": "near_priority",
+        "decision": "VERIFY",
+        "score": 0.7945,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ201956",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9269,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ201969",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9604,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ201977",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.7904,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ201983",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8033,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ201998",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2957,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202022",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.3821,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202025",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.3001,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202037",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.887,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202039",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8776,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202065",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.955,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202092",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2292,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202101",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.8789,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202112",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8464,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202126",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8576,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202140",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2933,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202143",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9409,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202153",
+        "case": "none",
+        "decision": "VERIFY",
+        "score": 0.7751,
+        "status": "conflicting_evidence",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202165",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.9483,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202180",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.2427,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202188",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8967,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202199",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.8389,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202239",
+        "case": "near_priority",
+        "decision": "RECOMMEND",
+        "score": 0.9501,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202248",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.7415,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202257",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8712,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202278",
+        "case": "none",
+        "decision": "RECOMMEND",
+        "score": 0.8952,
+        "status": "recommended",
+        "correct": true,
+        "has_duplicate_flag": false
+      },
+      {
+        "ticket_id": "REQ202279",
+        "case": "out_of_scope",
+        "decision": "ESCALATE",
+        "score": 0.4001,
+        "status": "insufficient_evidence",
+        "correct": false,
+        "has_duplicate_flag": false
+      }
+    ],
+    "generated_at": "2026-12-03T21:32:08"
+  }
+}

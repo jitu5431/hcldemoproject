@@ -3,9 +3,13 @@ from __future__ import annotations
 
 from fastapi import FastAPI
 
+from app.api.routes_analyze import router as analyze_router
+from app.api.routes_search import router as search_router
 from app.core.config import get_settings, get_taxonomy
 
 app = FastAPI(title="IT Ticket Analysis & Resolution Assistant", version="0.1.0")
+app.include_router(search_router)
+app.include_router(analyze_router)
 
 
 @app.get("/health")

@@ -182,10 +182,15 @@ evidence_agreement = share of the top-5 resolved matches whose resolution falls 
 | Condition | Decision | What the analyst sees |
 |---|---|---|
 | score ≥ 0.70 and LLM status = recommended | **RECOMMEND** | Ranked paths with evidence |
-| 0.45 ≤ score < 0.70, or citation repairs > 0 | **VERIFY** | Paths shown with a "verify before acting" banner |
-| score < 0.45, status ≠ recommended, or contradictory top matches | **ESCALATE** | No fix is suggested. Shows clarifying questions, the suggested assignment group and why it escalated |
+| 0.45 ≤ score < 0.70, citation repairs > 0, or **conflicting evidence** | **VERIFY** | Paths shown with a "verify before acting" banner. With conflicting evidence, both competing fixes and clarifying questions are shown |
+| score < 0.45, no matches, or status insufficient_evidence | **ESCALATE** | No fix is suggested. Shows clarifying questions, the suggested assignment group and why it escalated |
 
 The weights and thresholds are tuned on a validation split, not the test split. Calibration is reported in the evaluation.
+
+**Implementation note (changed after measuring):**
+- *Original design:* conflicting evidence led to ESCALATE.
+- *Finding on the val split:* reworded write-ups of the *same* fix were split into "conflicting" groups. The cause was a grouping threshold of 0.80, while same-fix resolution-note pairs have p05 = 0.64 and different-fix pairs a median of 0.61. That threshold escalated 13 of 80 clean tickets.
+- *Fix:* the threshold is now 0.65 (`GROUP_SIM` in `app/recommender/evidence.py`), and conflicting evidence maps to VERIFY, showing both paths and clarifying questions. The brief accepts a low-confidence response or a clarification request for contradictory evidence. On val, clean tickets now never escalate.
 
 ### 3.6 Claude integration details
 - SDK: the `anthropic` Python package. Model `claude-opus-5-5`, set with `output_config={"effort": "low"}` because this is mostly a writing task. Raise effort only if evaluation shows it helps. Default `max_tokens` is 4000.

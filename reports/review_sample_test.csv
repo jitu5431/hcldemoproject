@@ -1,0 +1,173 @@
+ticket_id,hard_case,gate_decision,gate_score,title,description,recommended_steps,citations,relevant_1to5,actionable_1to5,supported_1to5,comment
+INC105448,conflicting,RECOMMEND,0.8876,The mail client stalled on updating inbox since about an hour ago,"Caller: account executive, Dallas site, device HP EliteBook 840. Emails visible in webmail but not in Outlook since Monday. OST file is huge. Tried on another network, same result. Just this one user impacted; workaround is to use a colleague's PC.","1. Open Control Panel > Mail > Show Profiles
+2. Create a new Outlook profile
+3. Set it as default","1. INC102307: ""Open Control Panel > Mail > Show Profiles""
+2. INC102307: ""Create a new Outlook profile""
+3. INC102307: ""Set it as default""",,,,
+INC105642,conflicting,VERIFY,0.8209,globalprotect drops during calls,"Vpn disconnects every few minutes. Large downloads trigger it. No rush, whenever you get a chance.","1. Collect GlobalProtect logs (PanGPS.log)
+2. Set the client to SSL only / reduce MTU to 1300 on the adapter
+3. Ask the user to reboot the home router
+4. Monitor the connection for a day
+5. Collect GlobalProtect logs
+6. Upgrade GlobalProtect to the latest approved version
+7. Reboot the laptop
+8. Monitor the connection for a day","1. INC104656: ""Collect GlobalProtect logs (PanGPS.log)""
+2. INC104656: ""Set the client to SSL only / reduce MTU to 1300 on the adapter""
+3. INC104656: ""Ask the user to reboot the home router""
+4. INC104656: ""Monitor the connection for a day""
+5. INC103656: ""Collect GlobalProtect logs""
+6. INC103656: ""Upgrade GlobalProtect to the latest approved version""
+7. INC103656: ""Reboot the laptop""
+8. INC103656: ""Monitor the connection for a day""",,,,
+INC105497,decoy,RECOMMEND,0.8982,single sign-on broken,"Payroll specialist from Engineering, Chennai here. SSO not working - but only for Salesforce, which shows a SAML assertion error. Jira and other tiles are fine. Multiple users on the 4th floor are reporting this. Thanks","1. Verify the SAML error with the Salesforce login history
+2. Download the active signing certificate from the Okta app
+3. Upload it to Salesforce Single Sign-On settings
+4. Test SSO with a pilot user then notify users","1. INC103197: ""verify the SAML error with the Salesforce login history""
+2. INC103197: ""download the active signing certificate from the Okta app""
+3. INC103197: ""upload it to Salesforce Single Sign-On settings""
+4. INC103197: ""test SSO with a pilot user then notify users""",,,,
+INC105615,decoy,VERIFY,0.7996,Mailbox / logs full on server,"Hello, Monitoring alert: application server volume 96% full, app failing to write logs. Not related to mailbox quotas. Rebooted twice, no change. Several colleagues in the department have the same issue. Regards, Olga","1. Found largest folders with TreeSize/du
+2. Fix the log rotation job
+3. Monitor free space
+4. Identify largest folders with TreeSize/du
+5. Compress or move old logs
+6. Fix the log rotation job
+7. Monitor free space. Monitored 24h
+8. No recurrence","1. INC106466: ""Found largest folders with TreeSize/du""
+2. INC106466: ""Fix the log rotation job""
+3. INC106466: ""Monitor free space""
+4. INC104125: ""Identify largest folders with TreeSize/du""
+5. INC104125: ""Compress or move old logs""
+6. INC104125: ""Fix the log rotation job""
+7. INC104125: ""Monitor free space. Monitored 24h""
+8. INC104125: ""no recurrence""",,,,
+INC105499,near_priority,RECOMMEND,0.92,Help - the CRM deployment broke lead conversion,"Dear IT, Raised on behalf of a executive assistant in Customer Support. Users unable to convert leads since release. Symptoms: change was last night; started since the release. This started since yesterday afternoon and is getting in the way of daily work. Earlier today there was also service request group policy change for monitor lock, but that is fixed now. Just this one user impacted; workaround is to use a colleague's PC. Can wait until tomorrow. Regards, John","1. Confirm the change from deployment history
+2. Retest lead conversion
+3. Raise defect for fix","1. INC104354: ""Confirm the change from deployment history""
+2. INC104354: ""Retest lead conversion""
+3. INC104354: ""Raise defect for fix""",,,,
+INC105457,near_priority,VERIFY,0.7466,The reporting DB: crypto mining process found,"User reports that box CPU high, unknown binary. Working remotely on my Dell Latitude 7440. Found by monitoring. Host: srv-app-01.corp-example.local. Colleagues are not affected, just me. Thanks in advance.","1. Isolate server
+2. Kill process and collect artefacts
+3. Patch and close exposed port
+4. Rebuild if needed
+5. Isolate server
+6. Kill process and collect artefacts
+7. Patch and close exposed port
+8. Rebuild if needed
+9. Monitored 24h - no recurrence","1. INC106307: ""isolate server""
+2. INC106307: ""kill process and collect artefacts""
+3. INC106307: ""patch and close exposed port""
+4. INC106307: ""rebuild if needed""
+5. INC100974: ""isolate server""
+6. INC100974: ""kill process and collect artefacts""
+7. INC100974: ""patch and close exposed port""
+8. INC100974: ""rebuild if needed""
+9. INC100974: ""Monitored 24h - no recurrence""",,,,
+INC105434,none,RECOMMEND,0.8706,Domain ID - can't resolve any host names,"Nothing is resolving, DNS down. Whole office affected. Getting 'DNS host not responding'. Production is down for everyone. Thanks","1. Verified resolution failure from multiple sites
+2. Check the DNS Server service on domain controllers
+3. Reboot the DNS service / roll back the update","1. INC103901: ""Verified resolution failure from multiple sites""
+2. INC103901: ""Check the DNS Server service on domain controllers""
+3. INC103901: ""Reboot the DNS service / roll back the update""",,,,
+INC105486,none,VERIFY,0.5938,Help - time sync issue,"Hello, Working remotely on my Surface Laptop 5. Time sync issue. Symptoms: since VM migration. Only my ID seems affected.","1. Ran nslookup to confirm the returned IP
+2. Update/remove the stale A record in DNS Manager
+3. Reduce TTL and wait for replication
+4. Request users to ipconfig /flushdns","1. INC100717: ""Ran nslookup to confirm the returned IP""
+2. INC100717: ""Update/remove the stale A record in DNS Manager""
+3. INC100717: ""Reduce TTL and wait for replication""
+4. INC100717: ""Request users to ipconfig /flushdns""",,,,
+INC105600,out_of_scope,ESCALATE,0.2899,Boardroom TV will not cast,Raised on behalf of a marketing coordinator in Logistics. The smart TV in the boardroom won't accept screen casting from laptops.,,,,,,
+INC105661,out_of_scope,VERIFY,0.6547,Power outage on floor 2,"Power is out on half of floor 2 in the Frankfurt office, desks have no power.","1. Test with a known-good adapter
+2. Perform a hard reset (hold power 30s)
+3. Replace the adapter
+4. Arrange repair if the board fails","1. INC105338: ""Test with a known-good adapter""
+2. INC105338: ""Perform a hard reset (hold power 30s)""
+3. INC105338: ""Replace the adapter""
+4. INC105338: ""Arrange repair if the board fails""",,,,
+INC105595,vague,ESCALATE,0.1502,help,pls help asap,,,,,,
+INC105529,vague,RECOMMEND,0.8613,jira slow,jira super slow today,"1. Looked at Jira system info for heap usage and GC logs
+2. Execute a background reindex during low usage
+3. Monitor response times
+4. Increase JVM heap per sizing guide","1. INC105037: ""Looked at Jira system info for heap usage and GC logs""
+2. INC105037: ""Execute a background reindex during low usage""
+3. INC105037: ""Monitor response times""
+4. INC105037: ""Increase JVM heap per sizing guide""",,,,
+INC105462,vague,VERIFY,0.663,not able to work,not able to work at all,"1. Verified employee ID and that the request comes from the registered mailbox
+2. Trigger a new reset from the Payroll admin console using the OTP code option instead of the link
+3. Have the user complete the reset within 15 minutes
+4. Add the payroll sender to the URL-rewrite exclusion list via Messaging Team
+5. Confirm the user can view the latest payslip","1. REQ201597: ""Verified employee ID and that the request comes from the registered mailbox""
+2. REQ201597: ""Trigger a new reset from the Payroll admin console using the OTP code option instead of the link""
+3. REQ201597: ""Have the user complete the reset within 15 minutes""
+4. REQ201597: ""Add the payroll sender to the URL-rewrite exclusion list via Messaging Team""
+5. REQ201597: ""Confirm the user can view the latest payslip""",,,,
+INC105508,conflicting,RECOMMEND,0.923,URGENT: Outlook not syncing new e-mail,"Outlook folders not updating. Send/receive does nothing. Earlier today there was also MS Outlook search says nothing, but that is fixed now. Just this one user impacted; workaround is to use a colleague's PC. Quarter-end close is blocked, urgent.","1. Close Outlook
+2. Rename the OST file in %localappdata%\Microsoft\Outlook
+3. Reboot Outlook to rebuild the OST","1. INC104032: ""Close Outlook""
+2. INC104032: ""Rename the OST file in %localappdata%\Microsoft\Outlook""
+3. INC104032: ""Reboot Outlook to rebuild the OST""",,,,
+INC105937,conflicting,VERIFY,0.8269,Help - copier not printing,Printer offline. problem: Printer offline Tried restarting. Only affecting me. Device LT-FRA-92708.,"1. Restart the Print Spooler service
+2. Purge the local spool folder
+3. Re-add the printer
+4. Test print
+5. Print a configuration page to get the current IP
+6. Update the printer port on the print server
+7. Test print","1. INC105377: ""Restart the Print Spooler service""
+2. INC105377: ""Purge the local spool folder""
+3. INC105377: ""Re-add the printer""
+4. INC105377: ""Test print""
+5. INC104887: ""print a configuration page to get the current IP""
+6. INC104887: ""update the printer port on the print server""
+7. INC104887: ""test print""",,,,
+INC105545,decoy,RECOMMEND,0.9231,account locked after password change,"Hi team, Working remotely on my Lenovo ThinkPad T14. Not a user login - the reporting service account on Oracle is locked (ORA-28000) after the password rotation, so nightly reports failed. Already tried restarting. Multiple users on the 4th floor are reporting this. Thank you!","1. Identify the locked account with DBA_USERS (account_status)
+2. Find the failing client via the listener log / audit trail
+3. Refresh the stored password in the ETL connection from the vault
+4. Rerun the failed ETL jobs and confirm dashboards refresh
+5. Unlock with ALTER USER ... ACCOUNT UNLOCK","1. INC102386: ""Identify the locked account with DBA_USERS (account_status)""
+2. INC102386: ""Find the failing client via the listener log / audit trail""
+3. INC102386: ""Refresh the stored password in the ETL connection from the vault""
+4. INC102386: ""Rerun the failed ETL jobs and confirm dashboards refresh""
+5. INC102386: ""Unlock with ALTER USER ... ACCOUNT UNLOCK""",,,,
+INC105736,decoy,VERIFY,0.7851,"High CPU, very slow","Hello, My laptop is extremely slow, Task Manager shows disk at 100% and boot takes ages. It's my own machine, not a server. Already tried restarting. Single user affected, others are fine. Cheers","1. Check Task Manager for disk/CPU
+2. Free disk space with Storage Sense
+3. Disable unnecessary startup apps
+4. Execute pending Windows updates and reboot
+5. Check Task Manager for disk/CPU
+6. Free disk space with Storage Sense
+7. Run pending Windows updates and reboot
+8. Disable unnecessary startup apps. Monitored 24h
+9. No recurrence","1. INC101460: ""Check Task Manager for disk/CPU""
+2. INC101460: ""Free disk space with Storage Sense""
+3. INC101460: ""Disable unnecessary startup apps""
+4. INC101460: ""Execute pending Windows updates and reboot""
+5. INC102152: ""Check Task Manager for disk/CPU""
+6. INC102152: ""Free disk space with Storage Sense""
+7. INC102152: ""Run pending Windows updates and reboot""
+8. INC102152: ""Disable unnecessary startup apps. Monitored 24h""
+9. INC102152: ""no recurrence""",,,,
+INC105535,near_priority,RECOMMEND,0.9435,URGENT: SNOW catalog form message on submit,"Hi, The service portal order button does nothing. Older cost centres work. Getting 'Invalid reference: Cost Center'. Whole team of ~15 people cant work. Want this ASAP, payroll deadline today. Thanks","1. Reproduce with the affected cost centre
+2. Rerun the transform map for cost centres
+3. Asked the user to resubmit the request","1. INC101257: ""Reproduce with the affected cost centre""
+2. INC101257: ""Rerun the transform map for cost centres""
+3. INC101257: ""Asked the user to resubmit the request""",,,,
+INC106138,near_priority,VERIFY,0.709,"Issue with single sign-on: someone trying to logon, MFA spam","User reports that someone trying to authenticate, MFA spam. User is a legal counsel at Frankfurt, working from home today. From unknown location. Cleared the browser cache already. Single user affected, others are fine. Thanks in advance.","1. Verify identity via video call with ID or manager callback
+2. Reset the Okta Verify factor in the Okta admin console
+3. Have the user sign in and re-enroll Okta Verify on the new phone
+4. Advise to also enroll a backup factor
+5. Did a reset of the user's password
+6. Review sign-in logs for suspicious activity
+7. Block the phishing domain
+8. Scan the device. Monitored 24h - no recurrence","1. INC105349: ""Verify identity via video call with ID or manager callback""
+2. INC105349: ""Reset the Okta Verify factor in the Okta admin console""
+3. INC105349: ""Have the user sign in and re-enroll Okta Verify on the new phone""
+4. INC105349: ""Advise to also enroll a backup factor""
+5. INC100129: ""Did a reset of the user's password""
+6. INC100129: ""Review sign-in logs for suspicious activity""
+7. INC100129: ""Block the phishing domain""
+8. INC100129: ""Scan the device. Monitored 24h - no recurrence""",,,,
+INC105471,none,RECOMMEND,0.8266,The service portal: host CPU at 100%,"Dear IT, App server CPU spike. Symptoms: monitoring raised a CPU threshold alert. Not sure if related, last month I had 'the service portal lag when opening tickets'. Tried on another network, same result. Colleagues are not affected, just me. Regards, Rahul","1. Found the process with top/Task Manager
+2. Collect thread dump
+3. Bounce the process
+4. Fix retry configuration","1. INC101331: ""Found the process with top/Task Manager""
+2. INC101331: ""Collect thread dump""
+3. INC101331: ""Bounce the process""
+4. INC101331: ""Fix retry configuration""",,,,
