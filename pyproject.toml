@@ -1,0 +1,31 @@
+[project]
+name = "ticket-assistant"
+version = "0.1.0"
+description = "Intelligent IT Ticket Analysis and Resolution Assistant (HCLTech hackathon)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+    "pyyaml>=6.0",
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
+    "sentence-transformers>=3.0",
+    "rapidfuzz>=3.9",
+    "streamlit>=1.38",
+    "httpx>=0.27",
+    "anthropic>=0.70",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.uv]
+package = false

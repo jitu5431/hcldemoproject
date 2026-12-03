@@ -1,0 +1,79 @@
+# Ticket taxonomy (FR-01). Single source of truth for data generation, classifier and LLM prompts.
+categories:
+  Access:
+    - Password Reset
+    - Account Lockout
+    - Permission Request
+    - MFA Issue
+  Application:
+    - Application Crash
+    - Application Error
+    - Performance Degradation
+    - Login Failure
+  Network:
+    - VPN
+    - WiFi
+    - DNS
+    - Connectivity
+  Email & Collaboration:
+    - Outlook
+    - Teams
+    - Mailbox Full
+  Hardware:
+    - Laptop
+    - Printer
+    - Peripheral
+  Infrastructure & Config:
+    - Server
+    - Database
+    - Certificate
+    - Configuration Change
+  Security:
+    - Phishing
+    - Malware
+
+priorities:
+  P1: "Critical - production outage or security incident affecting many users"
+  P2: "High - major function degraded or many users affected, workaround hard"
+  P3: "Medium - single user or limited impact, workaround available"
+  P4: "Low - request, question or cosmetic issue"
+
+intents:
+  - incident
+  - service_request
+  - question
+
+applications:
+  - SAP ERP
+  - Salesforce CRM
+  - Outlook
+  - Microsoft Teams
+  - GlobalProtect VPN
+  - ServiceNow Portal
+  - Jira
+  - Payroll Portal
+  - Corporate WiFi
+  - Active Directory
+  - Oracle DB
+  - File Share
+  - Windows Laptop
+  - Printers
+  - Okta SSO
+
+environments: [prod, uat, dev]
+
+assignment_groups:
+  - Service Desk L1
+  - Identity & Access
+  - Network Ops
+  - Application Support
+  - Messaging Team
+  - End User Computing
+  - Infra & DB Ops
+  - Security Ops
+
+sensitivity_levels: [public, internal, restricted]   # ordered low -> high
+roles:
+  l1_analyst: internal      # max clearance
+  l2_engineer: internal
+  security_analyst: restricted
